@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>AI Chatbot</title>
+
+    <style>
+
+        body{
+            font-family: Arial;
+            background:#f1f1f1;
+            padding:40px;
+        }
+
+        .chatbox{
+            width:600px;
+            margin:auto;
+            background:white;
+            padding:20px;
+            border-radius:10px;
+        }
+
+        input{
+            width:80%;
+            padding:10px;
+        }
+
+        button{
+            padding:10px;
+        }
+
+        .response{
+            margin-top:20px;
+            background:#eee;
+            padding:15px;
+            border-radius:10px;
+        }
+
+    </style>
+
+</head>
+
+<body>
+
+<div class="chatbox">
+
+    <h2>AI Chatbot Honda</h2>
+
+    <form method="POST">
+
+        <input
+            type="text"
+            name="message"
+            placeholder="Nhập câu hỏi..."
+            required
+        >
+
+        <button type="submit">
+            Gửi
+        </button>
+
+    </form>
+
+    {% if response %}
+
+    <div class="response">
+
+        <b>AI:</b><br><br>
+
+        {{ response }}
+
+    </div>
+
+    {% endif %}
+
+</div>
+
+</body>
+</html>
